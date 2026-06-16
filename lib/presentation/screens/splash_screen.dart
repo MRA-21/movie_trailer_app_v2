@@ -113,7 +113,7 @@ class _SplashScreenState extends State<SplashScreen>
                     Opacity(
                       opacity: _logoOpacity.value,
                       child: Text(
-                        'CINEMA',
+                        'MUBARAK MOVIE TRAILER APP',
                         style: Theme.of(context)
                             .textTheme
                             .headlineLarge
